@@ -1,0 +1,21 @@
+# Saved player account (contains an email address)
+PLAYER.DAT
+
+# Build output from emu8086 and other assemblers
+*.com
+*.COM
+*.exe
+*.EXE
+*.obj
+*.lst
+*.list
+*.symbol
+*.debug
+*.map
+*.com_
+*.exe_
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db

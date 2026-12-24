@@ -1,0 +1,5 @@
+# DOS tools expect CRLF line endings
+*.asm text eol=crlf linguist-language=Assembly
+*.md  text
+*.png binary
+*.gif binary
