@@ -17,7 +17,7 @@
 
 ---
 
- Table of Contents
+## Table of Contents
 
 - [About the Project](#-about-the-project)
 - [Project Objectives](#-project-objectives)
@@ -35,13 +35,13 @@
 
 ---
 
- About the Project
+## About the Project
 
 **Minesweeper 8086** is a complete 5 × 5 Minesweeper game built as a semester project for Computer Organization and Assembly Language (COAL). The player creates an account, chooses a difficulty level and clears the board without hitting a mine.
 
 It uses only original 8086 instructions, BIOS and DOS interrupts, and direct writes to video memory. There are no libraries or macros.
 
- 🎯 Project Objectives
+ ## Project Objectives
 
 - Build a complete, playable game using only 8086 instructions.
 - Store and process a game board with arrays and indexed addressing.
@@ -49,16 +49,16 @@ It uses only original 8086 instructions, BIOS and DOS interrupts, and direct wri
 - Validate keyboard input and save the player's account to a file.
 - Draw a fast, colorful interface through direct video memory access.
 
- ✨ Game Features
+ ## Game Features
 
-- 🛡 **Safe first move:** mines are placed after the first reveal, so the first cell is never a mine.
-- 🌊 **Automatic opening:** blank cells open their neighbors through a breadth-first flood fill.
-- 🎯 **Three difficulty levels:** 3, 5 or 7 mines.
-- ⚡ **Fast rendering:** the board is updated in place in video memory instead of clearing the screen on every key.
-- 📊 **Live dashboard:** mines, flags, moves, score and safe cells left.
-- 🔐 **Saved account:** sign-up with input validation, stored in a file between sessions.
+-  **Safe first move:** mines are placed after the first reveal, so the first cell is never a mine.
+-  **Automatic opening:** blank cells open their neighbors through a breadth-first flood fill.
+-  **Three difficulty levels:** 3, 5 or 7 mines.
+-  **Fast rendering:** the board is updated in place in video memory instead of clearing the screen on every key.
+-  **Live dashboard:** mines, flags, moves, score and safe cells left.
+-  **Saved account:** sign-up with input validation, stored in a file between sessions.
 
- 💻 Technologies Used
+ ## Technologies Used
 
 | Technology | Purpose |
 |:---|:---|
@@ -67,7 +67,7 @@ It uses only original 8086 instructions, BIOS and DOS interrupts, and direct wri
 | DOSBox | Testing and smoother gameplay |
 | BIOS and DOS interrupts | Screen, keyboard, clock and file access |
 
- How to Run
+ ## How to Run
 
 **Requirements:** [emu8086](https://emu8086.com) on Windows.
 
@@ -79,7 +79,7 @@ It uses only original 8086 instructions, BIOS and DOS interrupts, and direct wri
 
 For smoother play, compile the file to a `.com` program in emu8086 and run that program in [DOSBox](https://www.dosbox.com).
 
-## 👾 Controls and Rules
+##  Controls and Rules
 
 | Key | Action |
 |:---|:---|
@@ -99,7 +99,7 @@ Reveal every safe cell without hitting a mine. A number shows how many of the ei
 | Medium (default) | 5 | 20 | 200 |
 | Hard | 7 | 18 | 180 |
 
- 🔄 Game Flowchart
+ ## Game Flowchart
 
 This is what happens when the player reveals a cell:
 
@@ -120,7 +120,7 @@ flowchart TD
 
 📄 **[View the complete program flowchart](docs/ARCHITECTURE.md#program-flow)**
 
- 🧠 COAL Concepts
+ ## COAL Concepts
 
 | Concept | Where it appears |
 |:---|:---|
@@ -133,7 +133,7 @@ flowchart TD
 | BIOS interrupts | `INT 10h` screen, `INT 16h` keyboard, `INT 1Ah` clock |
 | DOS interrupts | `INT 21h` text input, file access and program exit |
 
- 📸 Game Screenshots
+ ## Game Screenshots
 
 | Flag placed | Blank cells opened |
 |:---:|:---:|
@@ -155,7 +155,7 @@ flowchart TD
 
 </details>
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 minesweeper-8086/
@@ -172,7 +172,7 @@ minesweeper-8086/
 └── README.md
 ```
 
-📚 Project Documentation
+## Project Documentation
 
 📄 **[Architecture](docs/ARCHITECTURE.md):** program flow, memory layout, algorithms and interrupts
 📄 **[Testing](docs/TESTING.md):** test cases, simulated games and the bug that was fixed
@@ -184,7 +184,7 @@ minesweeper-8086/
  The board size is fixed at 5 × 5.
  Scores are not saved after a round.
 
-Repository by
+## Repository by
 Seemab Gul
   
 
