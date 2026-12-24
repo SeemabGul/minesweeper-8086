@@ -2,7 +2,7 @@
 
 # 💣 MINESWEEPER 8086
 
-### 🚩 A Classic Puzzle Game in Assembly Language
+ A Classic Puzzle Game in Assembly Language
 
 **Read the clues. Flag the mines. Clear the board.**
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 📌 Table of Contents
+ Table of Contents
 
 - [About the Project](#-about-the-project)
 - [Project Objectives](#-project-objectives)
@@ -35,13 +35,13 @@
 
 ---
 
-## 🎮 About the Project
+ About the Project
 
 **Minesweeper 8086** is a complete 5 × 5 Minesweeper game built as a semester project for Computer Organization and Assembly Language (COAL). The player creates an account, chooses a difficulty level and clears the board without hitting a mine.
 
 It uses only original 8086 instructions, BIOS and DOS interrupts, and direct writes to video memory. There are no libraries or macros.
 
-## 🎯 Project Objectives
+ 🎯 Project Objectives
 
 - Build a complete, playable game using only 8086 instructions.
 - Store and process a game board with arrays and indexed addressing.
@@ -49,7 +49,7 @@ It uses only original 8086 instructions, BIOS and DOS interrupts, and direct wri
 - Validate keyboard input and save the player's account to a file.
 - Draw a fast, colorful interface through direct video memory access.
 
-## ✨ Game Features
+ ✨ Game Features
 
 - 🛡 **Safe first move:** mines are placed after the first reveal, so the first cell is never a mine.
 - 🌊 **Automatic opening:** blank cells open their neighbors through a breadth-first flood fill.
@@ -58,7 +58,7 @@ It uses only original 8086 instructions, BIOS and DOS interrupts, and direct wri
 - 📊 **Live dashboard:** mines, flags, moves, score and safe cells left.
 - 🔐 **Saved account:** sign-up with input validation, stored in a file between sessions.
 
-## 💻 Technologies Used
+ 💻 Technologies Used
 
 | Technology | Purpose |
 |:---|:---|
@@ -67,7 +67,7 @@ It uses only original 8086 instructions, BIOS and DOS interrupts, and direct wri
 | DOSBox | Testing and smoother gameplay |
 | BIOS and DOS interrupts | Screen, keyboard, clock and file access |
 
-## 🚀 How to Run
+ How to Run
 
 **Requirements:** [emu8086](https://emu8086.com) on Windows.
 
@@ -99,7 +99,7 @@ Reveal every safe cell without hitting a mine. A number shows how many of the ei
 | Medium (default) | 5 | 20 | 200 |
 | Hard | 7 | 18 | 180 |
 
-## 🔄 Game Flowchart
+ 🔄 Game Flowchart
 
 This is what happens when the player reveals a cell:
 
@@ -120,7 +120,7 @@ flowchart TD
 
 📄 **[View the complete program flowchart](docs/ARCHITECTURE.md#program-flow)**
 
-## 🧠 COAL Concepts
+ 🧠 COAL Concepts
 
 | Concept | Where it appears |
 |:---|:---|
@@ -133,7 +133,7 @@ flowchart TD
 | BIOS interrupts | `INT 10h` screen, `INT 16h` keyboard, `INT 1Ah` clock |
 | DOS interrupts | `INT 21h` text input, file access and program exit |
 
-## 📸 Game Screenshots
+ 📸 Game Screenshots
 
 | Flag placed | Blank cells opened |
 |:---:|:---:|
@@ -172,23 +172,21 @@ minesweeper-8086/
 └── README.md
 ```
 
-## 📚 Project Documentation
+📚 Project Documentation
 
-- 📄 **[Architecture](docs/ARCHITECTURE.md):** program flow, memory layout, algorithms and interrupts
-- 📄 **[Testing](docs/TESTING.md):** test cases, simulated games and the bug that was fixed
+📄 **[Architecture](docs/ARCHITECTURE.md):** program flow, memory layout, algorithms and interrupts
+📄 **[Testing](docs/TESTING.md):** test cases, simulated games and the bug that was fixed
 
-## 📝 Known Limitations
+📝 Known Limitations
 
-- The login checks the username only. There is no password.
-- One account is stored at a time, and a new sign-up replaces the old one.
-- The board size is fixed at 5 × 5.
-- Scores are not saved after a round.
+ The login checks the username only. There is no password.
+ One account is stored at a time, and a new sign-up replaces the old one.
+ The board size is fixed at 5 × 5.
+ Scores are not saved after a round.
 
-## 👥 Team
-
-- Asma Zamir
-- Seemab Gul
-- Najam u Sahar
+Repository by
+Seemab Gul
+  
 
 ---
 
