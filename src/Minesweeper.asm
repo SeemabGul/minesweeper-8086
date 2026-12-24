@@ -46,7 +46,7 @@ cellText    db '[ ]',0
 banner      db 'M I N E S W E E P E R',0
 subTitle    db 'COAL PROJECT  /  8086 ASSEMBLY EDITION',0
 rule        db '======================================================================',0
-credits     db ' SEEMAB GUL ' ,0
+credits     db ' Submitted By: SEEMAB GUL ' ,0
 homeTitle   db 'PLAYER PORTAL',0
 home1       db '[1]  Create account',0
 home2       db '[2]  Login',0
